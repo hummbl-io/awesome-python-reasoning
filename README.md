@@ -102,3 +102,15 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, the contributors of this list have waived all copyright and related or neighboring rights to this work.
+
+
+---
+
+## Author
+
+**Reuben Bowlby** — Founder, [HUMMBL](https://github.com/hummbl-io)
+
+- GitHub: [@hummbl-dev](https://github.com/hummbl-dev)
+- X/Twitter: [@ReubenBowlby](https://x.com/ReubenBowlby)
+- LinkedIn: [reuben-bowlby](https://www.linkedin.com/in/reuben-bowlby/)
+- Website: [hummbl.io](https://www.hummbl.io)
