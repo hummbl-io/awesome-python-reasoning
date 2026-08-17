@@ -127,5 +127,5 @@ Learn more at [hummbl.io](https://www.hummbl.io).
 
 - GitHub: [@hummbl-io](https://github.com/hummbl-io)
 - X/Twitter: [@ReubenBowlby](https://x.com/ReubenBowlby)
-- LinkedIn: [reuben-bowlby](https://www.linkedin.com/in/reuben-bowlby/)
+- LinkedIn: [reuben-bowlby](`https://www.linkedin.com/in/reuben-bowlby/`)
 - Website: [hummbl.io](https://www.hummbl.io)
