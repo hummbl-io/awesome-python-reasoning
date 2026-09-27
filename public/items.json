@@ -1,0 +1,192 @@
+[
+  {
+    "name": "base120",
+    "url": "https://github.com/hummbl-io/base120",
+    "description": "120 reasoning operators across 6 transformation families (Perspective, Inversion, Composition, Decomposition, Recursion, Systems). Stdlib-only Python SDK, CLI, MCP server, append-only ledger. Zero dependencies.",
+    "category": "Python Libraries",
+    "category_slug": "python-libraries",
+    "badge": "Library",
+    "icon": "\ud83d\udc0d",
+    "github_repo": "hummbl-io/base120"
+  },
+  {
+    "name": "pyreason",
+    "url": "https://github.com/lab-v2/pyreason",
+    "description": "Explainable inference software supporting annotated, real-valued, graph-based and temporal logic. Neurosymbolic reasoning framework.",
+    "category": "Python Libraries",
+    "category_slug": "python-libraries",
+    "badge": "Library",
+    "icon": "\ud83d\udc0d",
+    "github_repo": "lab-v2/pyreason"
+  },
+  {
+    "name": "semantic-router",
+    "url": "https://github.com/aurelio-labs/semantic-router",
+    "description": "Superfast AI decision making and intelligent processing of multi-modal data. Route inputs to decisions using semantic similarity.",
+    "category": "Python Libraries",
+    "category_slug": "python-libraries",
+    "badge": "Library",
+    "icon": "\ud83d\udc0d",
+    "github_repo": "aurelio-labs/semantic-router"
+  },
+  {
+    "name": "cc-thinking-skills",
+    "url": "https://github.com/tjboudreaux/cc-thinking-skills",
+    "description": "28 eval-informed mental models and critical-thinking skills for Claude Code, GitHub Copilot, Codex, Cursor.",
+    "category": "Claude Code Skills",
+    "category_slug": "skills",
+    "badge": "Agent Skill",
+    "icon": "\u26a1",
+    "github_repo": "tjboudreaux/cc-thinking-skills"
+  },
+  {
+    "name": "mental-models-os",
+    "url": "https://github.com/darnoux/mental-models-os",
+    "description": "80 operational mental models as Claude Code skills with model chaining.",
+    "category": "Claude Code Skills",
+    "category_slug": "skills",
+    "badge": "Agent Skill",
+    "icon": "\u26a1",
+    "github_repo": "darnoux/mental-models-os"
+  },
+  {
+    "name": "claude-skills-mental-models",
+    "url": "https://github.com/cyperx84/claude-skills-mental-models",
+    "description": "Mental models and cognitive frameworks as Claude Code skills for better decision-making.",
+    "category": "Claude Code Skills",
+    "category_slug": "skills",
+    "badge": "Agent Skill",
+    "icon": "\u26a1",
+    "github_repo": "cyperx84/claude-skills-mental-models"
+  },
+  {
+    "name": "premortem",
+    "url": "https://github.com/AndyShaman/premortem",
+    "description": "Premortem skill for Claude Code \u2014 finds the concrete ways a plan could fail before commitment. Multi-agent silent scan, mitigation triplets.",
+    "category": "Claude Code Skills",
+    "category_slug": "skills",
+    "badge": "Agent Skill",
+    "icon": "\u26a1",
+    "github_repo": "AndyShaman/premortem"
+  },
+  {
+    "name": "awesome-concepts",
+    "url": "https://github.com/lukasz-madon/awesome-concepts",
+    "description": "Awesome list about all kinds of interesting topics: Laws, Principles, Mental Models, Cognitive Biases.",
+    "category": "Curated Lists",
+    "category_slug": "curated-lists",
+    "badge": "Curated List",
+    "icon": "\ud83d\udcda",
+    "github_repo": "lukasz-madon/awesome-concepts"
+  },
+  {
+    "name": "awesome-mental-models",
+    "url": "https://github.com/AdrienLemaire/awesome-mental-models",
+    "description": "Curated list of awesome mental models, heuristics, intuition pumps, atomic habits, tools for thought.",
+    "category": "Curated Lists",
+    "category_slug": "curated-lists",
+    "badge": "Curated List",
+    "icon": "\ud83d\udcda",
+    "github_repo": "AdrienLemaire/awesome-mental-models"
+  },
+  {
+    "name": "llm-reasoners",
+    "url": "https://github.com/maitrix-org/llm-reasoners",
+    "description": "A library for advanced large language model reasoning. Includes reasoning algorithms, evaluation frameworks, and training tools.",
+    "category": "LLM Reasoning Research",
+    "category_slug": "llm-reasoning",
+    "badge": "Research & Training",
+    "icon": "\ud83e\udde0",
+    "github_repo": "maitrix-org/llm-reasoners"
+  },
+  {
+    "name": "RAT-retrieval-augmented-thinking",
+    "url": "https://github.com/Doriandarko/RAT-retrieval-augmented-thinking",
+    "description": "Improves AI responses by leveraging DeepSeek's reasoning capabilities to guide other models through a structured thinking process.",
+    "category": "LLM Reasoning Research",
+    "category_slug": "llm-reasoning",
+    "badge": "Research & Training",
+    "icon": "\ud83e\udde0",
+    "github_repo": "Doriandarko/RAT-retrieval-augmented-thinking"
+  },
+  {
+    "name": "thinkchain",
+    "url": "https://github.com/martinbowling/thinkchain",
+    "description": "Advanced Claude streaming interface with interleaved thinking, dynamic tool discovery, and MCP integration.",
+    "category": "LLM Reasoning Research",
+    "category_slug": "llm-reasoning",
+    "badge": "Research & Training",
+    "icon": "\ud83e\udde0",
+    "github_repo": "martinbowling/thinkchain"
+  },
+  {
+    "name": "pyreason",
+    "url": "https://github.com/lab-v2/pyreason",
+    "description": "Explainable inference software supporting annotated, real-valued, graph-based and temporal logic. (Also listed in Python Libraries.)",
+    "category": "Neurosymbolic & Logic Reasoning",
+    "category_slug": "neurosymbolic",
+    "badge": "Neurosymbolic",
+    "icon": "\ud83d\udd2c",
+    "github_repo": "lab-v2/pyreason"
+  },
+  {
+    "name": "KAG",
+    "url": "https://github.com/OpenSPG/KAG",
+    "description": "Logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.",
+    "category": "Neurosymbolic & Logic Reasoning",
+    "category_slug": "neurosymbolic",
+    "badge": "Neurosymbolic",
+    "icon": "\ud83d\udd2c",
+    "github_repo": "OpenSPG/KAG"
+  },
+  {
+    "name": "semantic-router",
+    "url": "https://github.com/aurelio-labs/semantic-router",
+    "description": "Superfast AI decision making and intelligent processing of multi-modal data. (Also listed in Python Libraries.)",
+    "category": "Decision-Making Tools",
+    "category_slug": "decision-tools",
+    "badge": "Decision Support",
+    "icon": "\ud83c\udfaf",
+    "github_repo": "aurelio-labs/semantic-router"
+  },
+  {
+    "name": "PageIndex",
+    "url": "https://github.com/VectifyAI/PageIndex",
+    "description": "Document index for vectorless, reasoning-based RAG.",
+    "category": "Decision-Making Tools",
+    "category_slug": "decision-tools",
+    "badge": "Decision Support",
+    "icon": "\ud83c\udfaf",
+    "github_repo": "VectifyAI/PageIndex"
+  },
+  {
+    "name": "Farnam Street - Mental Models",
+    "url": "https://fs.blog/mental-models/",
+    "description": "Detailed explanations of ~100 mental models with examples and application guidance.",
+    "category": "Content & Learning Resources",
+    "category_slug": "content-resources",
+    "badge": "Resource",
+    "icon": "\ud83d\udcd6",
+    "github_repo": ""
+  },
+  {
+    "name": "Poor Charlie's Almanack",
+    "url": "https://www.poorcharliesalmanack.com/",
+    "description": "Charlie Munger's wisdom on building a \"latticework of mental models.\"",
+    "category": "Content & Learning Resources",
+    "category_slug": "content-resources",
+    "badge": "Resource",
+    "icon": "\ud83d\udcd6",
+    "github_repo": ""
+  },
+  {
+    "name": "Thinking, Fast and Slow",
+    "url": "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow",
+    "description": "Daniel Kahneman's framework for System 1 and System 2 thinking.",
+    "category": "Content & Learning Resources",
+    "category_slug": "content-resources",
+    "badge": "Resource",
+    "icon": "\ud83d\udcd6",
+    "github_repo": ""
+  }
+]
