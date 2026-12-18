@@ -23,7 +23,7 @@ A curated list of Python libraries, tools, and resources for structured reasonin
 
 Libraries that provide programmatic access to mental models or reasoning operators.
 
-- [base120](https://github.com/hummbl-io/base120) - 120 reasoning operators across 6 transformation families (Perspective, Inversion, Composition, Decomposition, Recursion, Systems). Stdlib-only Python SDK, CLI, MCP server, append-only ledger. Zero dependencies. ![Stars](https://img.shields.io/github/stars/hummbl-io/base120)
+- [base120](https://pypi.org/project/base120/) - 120 reasoning operators across 6 transformation families (Perspective, Inversion, Composition, Decomposition, Recursion, Systems). Stdlib-only Python SDK, CLI, MCP server, append-only ledger. Zero dependencies. ![PyPI](https://img.shields.io/pypi/v/base120)
 - [pyreason](https://github.com/lab-v2/pyreason) - Explainable inference software supporting annotated, real-valued, graph-based and temporal logic. Neurosymbolic reasoning framework. ![Stars](https://img.shields.io/github/stars/lab-v2/pyreason)
 - [semantic-router](https://github.com/aurelio-labs/semantic-router) - Superfast AI decision making and intelligent processing of multi-modal data. Route inputs to decisions using semantic similarity. ![Stars](https://img.shields.io/github/stars/aurelio-labs/semantic-router)
 
@@ -110,12 +110,12 @@ This repo is part of the [HUMMBL](https://github.com/hummbl-io) AI governance ar
 
 | Repo | Purpose |
 |------|---------|
-| [hummbl-governance](https://github.com/hummbl-io/hummbl-governance) | Governance runtime — kill switch, circuit breaker, cost governor, 34 primitives |
-| [mcp-server](https://github.com/hummbl-io/mcp-server) | MCP server for Base120 mental models — 120 reasoning operators for Claude/Cursor |
-| [base120](https://github.com/hummbl-io/base120) | 120 mental models for structured reasoning — stdlib-only Python library |
-| [crab](https://github.com/hummbl-io/crab) | CRAB protocol — Check, Reason, Act, Bus for multi-agent turn execution |
-| [docs](https://github.com/hummbl-io/docs) | Canonical public documentation — Mintlify-powered |
-| [hummbl-toolkit](https://github.com/hummbl-io/hummbl-toolkit) | HUMMBL utility toolkit |
+| [hummbl-governance](https://pypi.org/project/hummbl-governance/) | Governance runtime — kill switch, circuit breaker, cost governor, 34 primitives |
+| [hummbl-mcp-base120](https://github.com/hummbl-io/oss/tree/main/packages/python/hummbl-mcp-base120) | MCP server for Base120 mental models — 120 reasoning operators for Claude/Cursor |
+| [base120](https://pypi.org/project/base120/) | 120 mental models for structured reasoning — stdlib-only Python library |
+| `crab` (HUMMBL internal — private repo) | CRAB protocol — Check, Reason, Act, Bus for multi-agent turn execution |
+| `docs` (HUMMBL internal — private repo) | Internal documentation repository |
+| `hummbl-toolkit` (HUMMBL internal — private repo) | HUMMBL utility toolkit |
 
 Learn more at [hummbl.io](https://www.hummbl.io).
 
