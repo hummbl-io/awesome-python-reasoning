@@ -1,0 +1,10 @@
+# Private hummbl-io repos referenced for fleet context — 404 for anonymous
+# link checkers; content marking tracked separately under agents#2712-class work.
+https://github.com/hummbl-io/base120
+https://github.com/hummbl-io/mcp-server
+https://github.com/hummbl-io/hummbl-governance
+https://github.com/hummbl-io/hummbl-toolkit
+https://github.com/hummbl-io/docs
+https://github.com/hummbl-io/crab
+# x.com returns 403 to bot user-agents (link is live for humans).
+https://x.com/ReubenBowlby
