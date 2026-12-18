@@ -38,7 +38,7 @@ Thanks for your interest in contributing! This list is curated to help developer
 ### Example entry
 
 ```markdown
-- [base120](https://github.com/hummbl-io/base120) - 120 reasoning operators across 6 transformation families. Stdlib-only Python SDK, CLI, MCP server. ![Stars](https://img.shields.io/github/stars/hummbl-io/base120)
+- [base120](https://pypi.org/project/base120/) - 120 reasoning operators across 6 transformation families. Stdlib-only Python SDK, CLI, MCP server. ![PyPI](https://img.shields.io/pypi/v/base120)
 ```
 
 ## What we don't include
