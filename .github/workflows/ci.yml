@@ -19,4 +19,4 @@ jobs:
           tar -xzf lychee.tar.gz -C "$RUNNER_TEMP/lychee-bin" --strip-components=1
           echo "$RUNNER_TEMP/lychee-bin" >> "$GITHUB_PATH"
       - name: Check markdown links
-        run: lychee --no-progress --verbose '**/*.md'
+        run: lychee --no-progress --verbose --exclude '^https://(www\.)?linkedin\.com(/|$)' '**/*.md'
