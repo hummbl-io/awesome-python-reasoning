@@ -58,4 +58,4 @@ Pull requests are reviewed within 7 days. We may ask for:
 
 ## License
 
-By contributing, you agree that your contributions are licensed under CC0 (public domain).
+By contributing, you agree that your contributions are licensed under MIT OR Apache-2.0. See [LICENSE](LICENSE).
